@@ -41,6 +41,16 @@
     </main>
     <script>
       var canvas = document.querySelector("#unity-canvas");
+      canvas.addEventListener("wheel", function (event) {
+          if (event.ctrlKey) return;
+
+          event.preventDefault();
+
+          window.scrollBy({
+              top: event.deltaY,
+              behavior: "instant"
+          });
+      }, { passive: false });
       // Release canvas focus when navigating to the HTML portfolio.
       document.querySelector('.skip').addEventListener('click', () => canvas.blur());
       document.querySelector('#work').addEventListener('pointerdown', () => canvas.blur());
