@@ -3,9 +3,10 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Unity Web Player | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Joy Zhiyuan Yu | Portfolio</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
-    <link rel="stylesheet" href="TemplateData/style.css">
+    <link rel="stylesheet" href="TemplateData/style.css?v=hybrid1">
   </head>
   <body>
     <div id="unity-container" class="unity-desktop">
@@ -22,9 +23,27 @@
         <div id="unity-fullscreen-button"></div>
         <div id="unity-build-title">Portfolio</div>
       </div>
+      <a class="skip" href="#work">Skip to portfolio ↓</a>
     </div>
+    <main id="work">
+      <nav aria-label="Portfolio navigation"><a class="brand" href="#unity-container">JOY ZHIYUAN YU</a><div><a href="#games">Games</a><a href="#art">Art</a><a href="#sound">Sound</a><a href="#about">About</a></div></nav>
+      <header class="intro"><p class="eyebrow">INDEPENDENT GAME DESIGN · CREATIVE WORK</p><h1>Play is my<br>creative language<span>.</span></h1><p>Game designer, 2D artist and sound designer exploring the intersection of interaction, emotion and storytelling.</p><a href="#games">Explore selected work ↓</a></header>
+      <section id="games"><p class="eyebrow">01 / SELECTED WORK</p><h2>Game Design</h2><div class="projects">
+      <article><div class="placeholder dusk">DUSK</div><div class="details"><p class="eyebrow">Narrative · System Design</p><h3>Dusk</h3><p>A narrative walking simulator exploring memories, loss and the passage of a lifetime through interactive vignettes.</p></div></article>
+      <article><div class="placeholder love">LOVE, ACTUALLY?</div><div class="details"><p class="eyebrow">Interaction · Psychology</p><h3>Love, Actually?</h3><p>A physically interactive dating game exploring the psychological factors behind attraction and personal preferences.</p></div></article>
+      <article><div class="placeholder delivery">DELIVERCOO</div><div class="details"><p class="eyebrow">Game · Sound Design</p><h3>Delivercoo</h3><p>A fast-paced pigeon pizza delivery game set in New York City.</p></div></article>
+      <article><div class="placeholder rave">RAVEPOSER</div><div class="details"><p class="eyebrow">Rhythm · Animation</p><h3>RAVEPoser</h3><p>A playful rave-inspired rhythm game with hand-drawn animation.</p></div></article>
+      </div></section>
+      <section id="art"><p class="eyebrow">02 / VISUAL WORK</p><h2>2D Art &amp; Animation</h2><div class="projects"><article><div class="placeholder rave">ANIMATION</div><div class="details"><h3>RAVEPoser</h3><p>Expressive hand-drawn characters and rhythmic animation loops.</p></div></article><article><div class="placeholder forest">FOREST</div><div class="details"><h3>Forest project</h3><p>Sketch-like creatures and organic forms exploring pain and growth.</p></div></article></div></section>
+      <section id="sound"><p class="eyebrow">03 / AUDIO</p><h2>Sound Design</h2><div class="projects"><article class="details"><h3>Delivercoo</h3><p>Original electronic music, urban ambience and movement sounds.</p><!-- Add <audio controls preload="none" src="PortfolioAssets/Audio/delivercoo.mp3"></audio> when uploaded. --></article><article class="details"><h3>Dusk</h3><p>Original soundtracks and soundscapes that connect memory, repetition and emotion.</p><!-- Add audio here when uploaded. --></article></div></section>
+      <section id="about"><p class="eyebrow">04 / ABOUT</p><h2>About &amp; Contact</h2><p>I'm a game design student at NYU Tisch, working across system design, visual art, animation and sound.</p><a href="mailto:zy3020@nyu.edu">zy3020@nyu.edu</a></section>
+      <footer><span>Joy Zhiyuan Yu</span><a href="#unity-container">Back to interactive portfolio ↑</a></footer>
+    </main>
     <script>
       var canvas = document.querySelector("#unity-canvas");
+      // Release canvas focus when navigating to the HTML portfolio.
+      document.querySelector('.skip').addEventListener('click', () => canvas.blur());
+      document.querySelector('#work').addEventListener('pointerdown', () => canvas.blur());
 
       // Shows a temporary message banner/ribbon for a few seconds, or
       // a permanent error message on top of the canvas if type=='error'.
@@ -90,10 +109,6 @@
       if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
         // Mobile device style: fill the whole browser client area with the game canvas:
 
-        var meta = document.createElement('meta');
-        meta.name = 'viewport';
-        meta.content = 'width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes';
-        document.getElementsByTagName('head')[0].appendChild(meta);
         document.querySelector("#unity-container").className = "unity-mobile";
         canvas.className = "unity-mobile";
 
@@ -122,7 +137,7 @@
                 };
 
               }).catch((message) => {
-                alert(message);
+                unityShowBanner(message, "error");
               });
             };
 
