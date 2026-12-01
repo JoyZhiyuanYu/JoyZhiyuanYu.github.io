@@ -1,4 +1,4 @@
-// Edit project text and media paths here. Empty media fields are hidden.
+// Edit your project content here. Keep each id unique.
 const projects = [
     {
         "category": "games",
@@ -40,7 +40,8 @@ const projects = [
                 "image": "",
                 "audio": ""
             }
-        ]
+        ],
+        "id": "dusk-mechanics"
     },
     {
         "category": "games",
@@ -70,7 +71,8 @@ const projects = [
                 "image": "",
                 "audio": ""
             }
-        ]
+        ],
+        "id": "love-actually"
     },
     {
         "category": "art",
@@ -106,7 +108,8 @@ const projects = [
                 "image": "",
                 "audio": ""
             }
-        ]
+        ],
+        "id": "raveposer"
     },
     {
         "category": "art",
@@ -136,7 +139,8 @@ const projects = [
                 "image": "",
                 "audio": ""
             }
-        ]
+        ],
+        "id": "forest"
     },
     {
         "category": "sound",
@@ -172,7 +176,8 @@ const projects = [
                 "image": "",
                 "audio": ""
             }
-        ]
+        ],
+        "id": "delivercoo-sound"
     },
     {
         "category": "sound",
@@ -202,28 +207,7 @@ const projects = [
                 "image": "",
                 "audio": ""
             }
-        ]
-    },
-    {
-        "category": "games",
-        "title": "Delivercoo",
-        "style": "delivery",
-        "tag": "Game · Sound Design",
-        "overview": "A fast-paced pigeon pizza delivery game set in New York City.",
-        "cover": "PortfolioAssets/Images/delivercoo.png",
-        "video": "StreamingAssets/Videos/delivercoo.mp4",
-        "itchURL": "",
-        "sections": []
-    },
-    {
-        "category": "games",
-        "title": "RAVEPoser",
-        "style": "rave",
-        "tag": "Rhythm · Animation",
-        "overview": "A playful rave-inspired rhythm game with hand-drawn animation.",
-        "cover": "PortfolioAssets/Images/raveposer.png",
-        "video": "StreamingAssets/Videos/RAVEPoser.mp4",
-        "itchURL": "",
-        "sections": []
+        ],
+        "id": "dusk-sound"
     }
 ];

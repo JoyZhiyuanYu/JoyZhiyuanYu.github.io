@@ -7,7 +7,8 @@
     <title>Joy Zhiyuan Yu | Portfolio</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css?v=hybrid1">
-  </head>
+  <style>.intro h1{max-width:none;width:100%;font-size:clamp(48px,8vw,150px);line-height:1.05;letter-spacing:-.05em}@media(min-width:1000px){.intro h1{white-space:nowrap}} .projects article:focus-within,.projects article:hover{outline:1px solid #f5a0d8}</style>
+</head>
   <body>
     <div id="unity-container" class="unity-desktop">
       <canvas id="unity-canvas" width=960 height=600 tabindex="-1"></canvas>
@@ -26,55 +27,28 @@
       <a class="skip" href="#work">Skip to portfolio ↓</a>
     </div>
     <main id="work">
-      <nav aria-label="Portfolio navigation"><a class="brand" href="#unity-container">JOY ZHIYUAN YU</a><div><a href="#games">Games</a><a href="#art">Art</a><a href="#sound">Sound</a><a href="#about">About</a></div></nav>
+      <nav aria-label="Portfolio navigation"><a class="brand" href="#unity-container">JOY ZHIYUAN YU</a><div><a href="#games">Mechanics</a><a href="#art">Art</a><a href="#sound">Sound</a><a href="#about">About</a></div></nav>
       <header class="intro"><p class="eyebrow">INDEPENDENT GAME DESIGN · CREATIVE WORK</p><h1>Joy Zhiyuan Yu<span>.</span></h1><p>Game designer, 2D artist and sound designer exploring the intersection of interaction, emotion and storytelling.</p><a href="#games">Explore selected work ↓</a></header>
-      <section id="games"><p class="eyebrow">01 / SELECTED WORK</p><h2>Game Design</h2><div class="projects"></div></section>
+      <section id="games"><p class="eyebrow">01 / SELECTED WORK</p><h2>Mechanics Design</h2><div class="projects"></div></section>
       <section id="art"><p class="eyebrow">02 / VISUAL WORK</p><h2>2D Art &amp; Animation</h2><div class="projects"></div></section>
       <section id="sound"><p class="eyebrow">03 / AUDIO</p><h2>Sound Design</h2><div class="projects"></div></section>
       <section id="about"><p class="eyebrow">04 / ABOUT</p><h2>About &amp; Contact</h2><p>I'm a game design student at NYU Tisch, working across system design, visual art, animation and sound.</p><a href="mailto:zy3020@nyu.edu">zy3020@nyu.edu</a></section>
       <footer><span>Joy Zhiyuan Yu</span><a href="#unity-container">Back to interactive portfolio ↑</a></footer>
     </main>
-<script src="projects.js"></script>
+<script src="projects.js?v=pages1"></script>
 <script>
-(function () {
-  function el(tag, text, cls) {
-    const node = document.createElement(tag);
-    if (text) node.textContent = text;
-    if (cls) node.className = cls;
-    return node;
-  }
-  function media(tag, src, parent) {
-    if (!src) return;
-    const node = el(tag); node.src = src;
-    if (tag === 'img') { node.alt = ''; node.loading = 'lazy'; }
-    else { node.controls = true; node.preload = 'none'; }
-    node.style.cssText = 'display:block;max-width:100%;width:100%;margin:1rem 0';
-    parent.append(node);
-  }
-  for (const p of projects) {
-    const grid = document.querySelector('#' + p.category + ' .projects');
-    if (!grid) continue;
-    const card = el('article');
-    if (p.cover) media('img', p.cover, card);
-    else if (p.category !== 'sound') card.append(el('div', p.title.toUpperCase(), 'placeholder ' + p.style));
-    const body = el('div', '', 'details');
-    body.append(el('p', p.tag, 'eyebrow'), el('h3', p.title), el('p', p.overview));
-    if (p.sections.length || p.video || p.itchURL) {
-      const detail = el('details');
-      const summary = el('summary', 'View project');
-      summary.style.cssText = 'cursor:pointer;color:#f5a0d8;margin-top:1rem';
-      detail.append(summary);
-      media('video', p.video, detail);
-      for (const section of p.sections) {
-        detail.append(el('h4', section.heading), el('p', section.text));
-        media('img', section.image, detail); media('audio', section.audio, detail);
-      }
-      if (p.itchURL) { const link = el('a', 'Play on itch.io'); link.href = p.itchURL; detail.append(link); }
-      body.append(detail);
-    }
-    card.append(body); grid.append(card);
-  }
-})();
+for (const p of projects) {
+ const grid = document.querySelector('#' + p.category + ' .projects');
+ if (!grid) continue;
+ const card = document.createElement('article');
+ const link = document.createElement('a');
+ link.href = 'project.html?id=' + encodeURIComponent(p.id);
+ link.style.cssText = 'display:block;height:100%;color:inherit;text-decoration:none';
+ if (p.cover) { const img = document.createElement('img'); img.src=p.cover; img.alt=p.title; img.loading='lazy'; img.style.cssText='display:block;width:100%;aspect-ratio:16/9;object-fit:cover'; link.append(img); }
+ const body = document.createElement('div'); body.className='details';
+ for (const [tag, value, cls] of [['p',p.tag,'eyebrow'],['h3',p.title,''],['p',p.overview,''],['p','View project ↗','']]) { const e=document.createElement(tag); e.textContent=value; e.className=cls; if(value==='View project ↗') e.style.color='#f5a0d8'; body.append(e); }
+ link.append(body); card.append(link); grid.append(card);
+}
 </script>
     <script>
       var canvas = document.querySelector("#unity-canvas");
