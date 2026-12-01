@@ -1,44 +1,50 @@
-// Edit your project content here. Keep each id unique.
+// Edit project content here. Keep each id unique.
 const projects = [
     {
         "category": "games",
         "title": "Dusk",
         "style": "dusk",
         "tag": "Narrative · System Design",
-        "overview": "A nostalgic, liminal walking simulator exploring a lifetime of memories in the moments before death.",
+        "overview": "A nostalgic, liminal experience in which the player embarks on a cathartic and introspective journey through their life's memories in the moments before passing away.",
         "cover": "PortfolioAssets/Images/dusk.png",
         "video": "StreamingAssets/Videos/dusk.mp4",
         "itchURL": "",
         "sections": [
             {
                 "heading": "System Design",
-                "text": "Self-contained flashbacks combine narrative and interactive mechanics to create an emotional journey.",
-                "image": "",
-                "audio": ""
+                "text": "The game is a single-player walking simulator that incorporates narrative-driven mini-games to create an emotional catharsis.\n\nInspired by the phenomenon of life flashing before one's eyes, the experience is structured around a series of fragmented memories. Each memory functions as a self-contained vignette with distinct gameplay mechanics, maintaining player engagement while reinforcing the emotional significance of each narrative stage.\n\nRather than treating mini-games as separate gameplay, I designed interactions as narrative devices, allowing players to experience the protagonist's emotional journey through their own actions.",
+                "image": "PortfolioAssets/Images/Dusk/duskflowchart.png",
+                "layout": "stack"
             },
             {
-                "heading": "Fishing",
-                "text": "Fishing with the protagonist’s mother evokes childhood comfort and nostalgia.",
-                "image": "",
-                "audio": ""
+                "heading": "Mechanics as Narrative",
+                "layout": "heading"
             },
             {
-                "heading": "Typing",
-                "text": "Repetitive typing reflects adult work pressure and the growing distance between the protagonist and his family.",
-                "image": "",
-                "audio": ""
+                "heading": "Fishing — Nostalgia",
+                "text": "Fishing represents the innocence of the protagonist's childhood and the emotional bonds between family members. Through its slow-paced and repetitive interactions, the mechanic evokes a sense of serenity and nostalgia.",
+                "image": "PortfolioAssets/Images/Dusk/fishing.png",
+                "layout": "right"
             },
             {
-                "heading": "Lottery Tickets",
-                "text": "Scratching tickets turns repetition into obsession. Visual glitches reveal family memories and the consequences of desperation.",
-                "image": "",
-                "audio": ""
+                "heading": "Typing — Reflection",
+                "text": "At this stage of the protagonist's life, his family begins to fall apart. Typing transforms the passive experience of reading a narrative into an active process of reflection. By physically typing out the protagonist's words, players embody his repetitive work routine, experiencing how his devotion to work gradually leads to the neglect of his family. The mechanic reinforces the emotional disconnect between his professional ambitions and personal relationships.",
+                "image": "PortfolioAssets/Images/Dusk/typing.png",
+                "layout": "left"
             },
             {
-                "heading": "Contributions & Team",
-                "text": "Narrative design, system design, 2D art, sound design and programming. Team: Joy Yu, Rui Xu, James Li, Darren Ma.",
-                "image": "",
-                "audio": ""
+                "heading": "Scratching Lottery Tickets — Desperation",
+                "text": "The protagonist's later life is defined by an insatiable desire for more, driven by the belief that money could resolve all his problems. Repeatedly scratching lottery tickets reflects his growing desperation and relentless pursuit of fulfilment.\n\nUnexpected visual glitches introduce other scratchable objects, such as his son's college savings, his wife's tumour report, and his family photograph. By applying the same gambling mechanic to these deeply personal objects, the boundaries between financial desire and emotional loss begin to blur, revealing the destructive consequences of his obsession.",
+                "image": "PortfolioAssets/Images/Dusk/scratching.png",
+                "layout": "stack"
+            },
+            {
+                "heading": "My Contributions",
+                "text": "System Design · Narrative Design · 2D Art · Sound Design · Programming"
+            },
+            {
+                "heading": "Team",
+                "text": "A collaborative project developed by Joy Yu, Rui Xu, James Li, and Darren Ma."
             }
         ],
         "id": "dusk-mechanics"
