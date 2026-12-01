@@ -6,8 +6,8 @@ const projects = [
         "style": "dusk",
         "tag": "Narrative · System Design",
         "overview": "A nostalgic, liminal walking simulator exploring a lifetime of memories in the moments before death.",
-        "cover": "",
-        "video": "",
+        "cover": "PortfolioAssets/Images/dusk.png",
+        "video": "StreamingAssets/Videos/dusk.mp4",
         "itchURL": "",
         "sections": [
             {
@@ -48,8 +48,8 @@ const projects = [
         "style": "love",
         "tag": "Interaction · Psychology",
         "overview": "A physically interactive dating game exploring the psychological factors behind interpersonal attraction.",
-        "cover": "",
-        "video": "",
+        "cover": "PortfolioAssets/Images/love.png",
+        "video": "StreamingAssets/Videos/love.mp4",
         "itchURL": "",
         "sections": [
             {
@@ -78,8 +78,8 @@ const projects = [
         "style": "rave",
         "tag": "2D Art · Animation",
         "overview": "A rave-inspired game combining hand-drawn animation and rhythmic interaction.",
-        "cover": "",
-        "video": "",
+        "cover": "PortfolioAssets/Images/raveposer.png",
+        "video": "StreamingAssets/Videos/RAVEPoser.mp4",
         "itchURL": "",
         "sections": [
             {
@@ -114,8 +114,8 @@ const projects = [
         "style": "forest",
         "tag": "2D Art · Creature Design",
         "overview": "A quiet forest-growing experience exploring pain and growth through organic forms.",
-        "cover": "",
-        "video": "",
+        "cover": "PortfolioAssets/Images/forest.png",
+        "video": "StreamingAssets/Videos/forest.mp4",
         "itchURL": "",
         "sections": [
             {
@@ -144,8 +144,8 @@ const projects = [
         "style": "delivery",
         "tag": "Music · Environmental Audio",
         "overview": "Original electronic music and urban soundscapes for a fast-paced pigeon pizza delivery game set in New York City.",
-        "cover": "",
-        "video": "",
+        "cover": "PortfolioAssets/Images/delivercoo.png",
+        "video": "StreamingAssets/Videos/delivercoo.mp4",
         "itchURL": "",
         "sections": [
             {
@@ -180,8 +180,8 @@ const projects = [
         "style": "dusk",
         "tag": "Music · Auditory Storytelling",
         "overview": "Original soundtracks and soundscapes connect memory, repetition and emotion.",
-        "cover": "",
-        "video": "",
+        "cover": "PortfolioAssets/Images/dusk.png",
+        "video": "StreamingAssets/Videos/dusk.mp4",
         "itchURL": "",
         "sections": [
             {
@@ -210,8 +210,8 @@ const projects = [
         "style": "delivery",
         "tag": "Game · Sound Design",
         "overview": "A fast-paced pigeon pizza delivery game set in New York City.",
-        "cover": "",
-        "video": "",
+        "cover": "PortfolioAssets/Images/delivercoo.png",
+        "video": "StreamingAssets/Videos/delivercoo.mp4",
         "itchURL": "",
         "sections": []
     },
@@ -221,8 +221,8 @@ const projects = [
         "style": "rave",
         "tag": "Rhythm · Animation",
         "overview": "A playful rave-inspired rhythm game with hand-drawn animation.",
-        "cover": "",
-        "video": "",
+        "cover": "PortfolioAssets/Images/raveposer.png",
+        "video": "StreamingAssets/Videos/RAVEPoser.mp4",
         "itchURL": "",
         "sections": []
     }
