@@ -27,18 +27,55 @@
     </div>
     <main id="work">
       <nav aria-label="Portfolio navigation"><a class="brand" href="#unity-container">JOY ZHIYUAN YU</a><div><a href="#games">Games</a><a href="#art">Art</a><a href="#sound">Sound</a><a href="#about">About</a></div></nav>
-      <header class="intro"><p class="eyebrow">INDEPENDENT GAME DESIGN · CREATIVE WORK</p><h1>Play is my<br>creative language<span>.</span></h1><p>Game designer, 2D artist and sound designer exploring the intersection of interaction, emotion and storytelling.</p><a href="#games">Explore selected work ↓</a></header>
-      <section id="games"><p class="eyebrow">01 / SELECTED WORK</p><h2>Game Design</h2><div class="projects">
-      <article><div class="placeholder dusk">DUSK</div><div class="details"><p class="eyebrow">Narrative · System Design</p><h3>Dusk</h3><p>A narrative walking simulator exploring memories, loss and the passage of a lifetime through interactive vignettes.</p></div></article>
-      <article><div class="placeholder love">LOVE, ACTUALLY?</div><div class="details"><p class="eyebrow">Interaction · Psychology</p><h3>Love, Actually?</h3><p>A physically interactive dating game exploring the psychological factors behind attraction and personal preferences.</p></div></article>
-      <article><div class="placeholder delivery">DELIVERCOO</div><div class="details"><p class="eyebrow">Game · Sound Design</p><h3>Delivercoo</h3><p>A fast-paced pigeon pizza delivery game set in New York City.</p></div></article>
-      <article><div class="placeholder rave">RAVEPOSER</div><div class="details"><p class="eyebrow">Rhythm · Animation</p><h3>RAVEPoser</h3><p>A playful rave-inspired rhythm game with hand-drawn animation.</p></div></article>
-      </div></section>
-      <section id="art"><p class="eyebrow">02 / VISUAL WORK</p><h2>2D Art &amp; Animation</h2><div class="projects"><article><div class="placeholder rave">ANIMATION</div><div class="details"><h3>RAVEPoser</h3><p>Expressive hand-drawn characters and rhythmic animation loops.</p></div></article><article><div class="placeholder forest">FOREST</div><div class="details"><h3>Forest project</h3><p>Sketch-like creatures and organic forms exploring pain and growth.</p></div></article></div></section>
-      <section id="sound"><p class="eyebrow">03 / AUDIO</p><h2>Sound Design</h2><div class="projects"><article class="details"><h3>Delivercoo</h3><p>Original electronic music, urban ambience and movement sounds.</p><!-- Add <audio controls preload="none" src="PortfolioAssets/Audio/delivercoo.mp3"></audio> when uploaded. --></article><article class="details"><h3>Dusk</h3><p>Original soundtracks and soundscapes that connect memory, repetition and emotion.</p><!-- Add audio here when uploaded. --></article></div></section>
+      <header class="intro"><p class="eyebrow">INDEPENDENT GAME DESIGN · CREATIVE WORK</p><h1>Joy Zhiyuan<br>Yu<span>.</span></h1><p>Game designer, 2D artist and sound designer exploring the intersection of interaction, emotion and storytelling.</p><a href="#games">Explore selected work ↓</a></header>
+      <section id="games"><p class="eyebrow">01 / SELECTED WORK</p><h2>Game Design</h2><div class="projects"></div></section>
+      <section id="art"><p class="eyebrow">02 / VISUAL WORK</p><h2>2D Art &amp; Animation</h2><div class="projects"></div></section>
+      <section id="sound"><p class="eyebrow">03 / AUDIO</p><h2>Sound Design</h2><div class="projects"></div></section>
       <section id="about"><p class="eyebrow">04 / ABOUT</p><h2>About &amp; Contact</h2><p>I'm a game design student at NYU Tisch, working across system design, visual art, animation and sound.</p><a href="mailto:zy3020@nyu.edu">zy3020@nyu.edu</a></section>
       <footer><span>Joy Zhiyuan Yu</span><a href="#unity-container">Back to interactive portfolio ↑</a></footer>
     </main>
+<script src="projects.js"></script>
+<script>
+(function () {
+  function el(tag, text, cls) {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
+    if (cls) node.className = cls;
+    return node;
+  }
+  function media(tag, src, parent) {
+    if (!src) return;
+    const node = el(tag); node.src = src;
+    if (tag === 'img') { node.alt = ''; node.loading = 'lazy'; }
+    else { node.controls = true; node.preload = 'none'; }
+    node.style.cssText = 'display:block;max-width:100%;width:100%;margin:1rem 0';
+    parent.append(node);
+  }
+  for (const p of projects) {
+    const grid = document.querySelector('#' + p.category + ' .projects');
+    if (!grid) continue;
+    const card = el('article');
+    if (p.cover) media('img', p.cover, card);
+    else if (p.category !== 'sound') card.append(el('div', p.title.toUpperCase(), 'placeholder ' + p.style));
+    const body = el('div', '', 'details');
+    body.append(el('p', p.tag, 'eyebrow'), el('h3', p.title), el('p', p.overview));
+    if (p.sections.length || p.video || p.itchURL) {
+      const detail = el('details');
+      const summary = el('summary', 'View project');
+      summary.style.cssText = 'cursor:pointer;color:#f5a0d8;margin-top:1rem';
+      detail.append(summary);
+      media('video', p.video, detail);
+      for (const section of p.sections) {
+        detail.append(el('h4', section.heading), el('p', section.text));
+        media('img', section.image, detail); media('audio', section.audio, detail);
+      }
+      if (p.itchURL) { const link = el('a', 'Play on itch.io'); link.href = p.itchURL; detail.append(link); }
+      body.append(detail);
+    }
+    card.append(body); grid.append(card);
+  }
+})();
+</script>
     <script>
       var canvas = document.querySelector("#unity-canvas");
       canvas.addEventListener("wheel", function (event) {
