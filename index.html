@@ -588,7 +588,7 @@
 
 
         script.onload = () => {
-
+            config.devicePixelRatio = 1;
             createUnityInstance(canvas, config, (progress) => {
 
                 document.querySelector(
@@ -600,6 +600,22 @@
                 document.querySelector(
                     "#unity-loading-bar"
                 ).style.display = "none";
+
+                // Pause Unity when its canvas is outside the viewport.
+                let lastPaused = null;
+                const gameObserver = new IntersectionObserver(([entry]) => {
+                    const paused = !entry.isIntersecting || entry.intersectionRatio < 0.01;
+                    if (paused === lastPaused) return;
+                    lastPaused = paused;
+                    if (paused) unfocusGame();
+                    unityInstance.SendMessage(
+                        "WebPerformance",
+                        paused ? "PauseGame" : "ResumeGame"
+                    );
+                }, { threshold: [0, 0.01] });
+
+                gameObserver.observe(canvas);
+
 
                 document.querySelector(
                     "#unity-fullscreen-button"
