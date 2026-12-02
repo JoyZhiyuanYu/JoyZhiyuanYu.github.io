@@ -13,7 +13,7 @@ const projects = [
             {
                 "heading": "System Design",
                 "text": "The game is a single-player walking simulator that incorporates narrative-driven mini-games to create an emotional catharsis.\n\nInspired by the phenomenon of life flashing before one's eyes, the experience is structured around a series of fragmented memories. Each memory functions as a self-contained vignette with distinct gameplay mechanics, maintaining player engagement while reinforcing the emotional significance of each narrative stage.\n\nRather than treating mini-games as separate gameplay, I designed interactions as narrative devices, allowing players to experience the protagonist's emotional journey through their own actions.",
-                "image": "PortfolioAssets/Images/Dusk/duskflowchart.png",
+                "image": "PortfolioAssets/Images/dusk/duskflowchart.png",
                 "layout": "stack"
             },
             {
@@ -23,19 +23,19 @@ const projects = [
             {
                 "heading": "Fishing — Nostalgia",
                 "text": "Fishing represents the innocence of the protagonist's childhood and the emotional bonds between family members. Through its slow-paced and repetitive interactions, the mechanic evokes a sense of serenity and nostalgia.",
-                "image": "PortfolioAssets/Images/Dusk/fishing.png",
+                "image": "PortfolioAssets/Images/dusk/fishing.png",
                 "layout": "right"
             },
             {
                 "heading": "Typing — Reflection",
                 "text": "At this stage of the protagonist's life, his family begins to fall apart. Typing transforms the passive experience of reading a narrative into an active process of reflection. By physically typing out the protagonist's words, players embody his repetitive work routine, experiencing how his devotion to work gradually leads to the neglect of his family. The mechanic reinforces the emotional disconnect between his professional ambitions and personal relationships.",
-                "image": "PortfolioAssets/Images/Dusk/typing.png",
+                "image": "PortfolioAssets/Images/dusk/typing.png",
                 "layout": "left"
             },
             {
                 "heading": "Scratching Lottery Tickets — Desperation",
                 "text": "The protagonist's later life is defined by an insatiable desire for more, driven by the belief that money could resolve all his problems. Repeatedly scratching lottery tickets reflects his growing desperation and relentless pursuit of fulfilment.\n\nUnexpected visual glitches introduce other scratchable objects, such as his son's college savings, his wife's tumour report, and his family photograph. By applying the same gambling mechanic to these deeply personal objects, the boundaries between financial desire and emotional loss begin to blur, revealing the destructive consequences of his obsession.",
-                "image": "PortfolioAssets/Images/Dusk/scratching.png",
+                "image": "PortfolioAssets/Images/dusk/scratching.png",
                 "layout": "stack"
             },
             {
