@@ -591,6 +591,43 @@
         document.body.appendChild(script);
 
     </script>
+<a id="translate-button"
+   href="#"
+   onclick="translateChinese(); return false;">
+   中文
+</a>
 
+<style>
+#translate-button {
+    position: fixed;
+    top: 24px;
+    right: 24px;
+    padding: 10px 20px;
+    background: #18171e;
+    color: #f5a0d8;
+    border: 1px solid #f5a0d8;
+    border-radius: 30px;
+    font-size: 16px;
+    text-decoration: none;
+    z-index: 9999;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#translate-button:hover {
+    background: #f5a0d8;
+    color: #18171e;
+}
+</style>
+
+<script>
+function translateChinese() {
+    window.open(
+        "https://translate.google.com/translate?sl=en&tl=zh-CN&u=" +
+        encodeURIComponent(window.location.href),
+        "_blank"
+    );
+}
+</script>
 </body>
 </html>
