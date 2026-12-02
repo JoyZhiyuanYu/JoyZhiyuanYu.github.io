@@ -321,41 +321,70 @@ const projects = [
             {
                 "heading": "Team",
                 "text": "A collaborative project developed by Joy Yu, Rui Xu, Paige Nanjo, Serena Li, and Casey Varnelis.",
-                "layout": "subsection",
                 "image": "",
                 "audio": ""
             }
         ]
     },
-    {
+        {
+        "id": "dusk-sound",
         "category": "sound",
         "title": "The Light at Dusk",
         "style": "dusk",
         "tag": "Music · Auditory Storytelling",
-        "overview": "Original soundtracks and soundscapes connect memory, repetition and emotion.",
-        "cover": "PortfolioAssets/Images/dusk.png",
+        "overview": "A nostalgic, liminal experience in which the player embarks on a cathartic and introspective journey through their life's memories in the moments before passing away.",
+        "cover": "PortfolioAssets/Images/dusk-sound.png",
         "video": "StreamingAssets/Videos/dusk.mp4",
         "itchURL": "",
         "sections": [
             {
                 "heading": "Sound Direction",
-                "text": "Diegetic sounds ground the memories, while non-diegetic music shapes the liminal space and ending.",
+                "text": "The sound direction centers on nostalgia, loss, and catharsis. The game consists of five environments: three memories representing childhood, adulthood, and middle age, a liminal space connecting these memories, and a final sequence.\n\nI intentionally separated diegetic and non-diegetic sound to distinguish lived experiences from the protagonist's internal psychological state.\n\nDiegetic environmental sounds dominate the memory sequences, grounding players in the protagonist's past and creating a sense of presence. Non-diegetic music is primarily used in the liminal space and ending sequence, emphasizing their emotional and psychological significance.\n\nThe music within the liminal space is inspired by the experience of hearing music internally while immersed in one's thoughts. Rather than representing a physical location, the space exists within the protagonist's consciousness.",
                 "image": "",
                 "audio": ""
             },
             {
                 "heading": "Musical Direction",
-                "text": "Three related soundtracks develop a shared musical identity. The title uses reverb, delay and a heartbeat; the liminal scene uses soft keys and bells; the ending accelerates from 130 to 200 BPM before sudden silence.",
+                "text": "The three original soundtracks share a recurring harmonic progression in D major, balancing warmth and tranquility with an underlying sense of melancholy.\n\nBy maintaining a consistent harmonic foundation while varying instrumentation, tempo, and texture, I aimed to establish musical coherence and develop a recognizable emotional identity throughout the experience.",
                 "image": "",
                 "audio": ""
             },
             {
+                "heading": "Title Music",
+                "text": "The title music features a minimalist arrangement of three tracks. Extensive reverb and delay create a hollow, spacious soundscape, reflecting the emptiness of the game's mountainous environment.\n\nA subtle heartbeat is layered beneath the instrumental sounds, foreshadowing the game's central themes of life and mortality.\n\nThe sparse instrumentation establishes a sense of isolation and uncertainty before the narrative begins.",
+                "image": "PortfolioAssets/Images/dusk/title.png",
+                "audio": "PortfolioAssets/Audio/dusk/title.mp3"
+            },
+            {
+                "heading": "Liminal Space Music",
+                "text": "The electronic synthesizers introduced in the title music are replaced with acoustic-style instrumentation, creating a softer and more nostalgic atmosphere. The slow tempo encourages players to move through the environment without urgency, allowing time for contemplation.\n\nThe arrangement introduces melodic elements through three instrumental textures: soft keys, piano-like keys, and bells. The soft keys enrich the harmonic layers, while the bells introduce a delicate, airy quality to the composition.\n\nAfter two repetitions, an alternative chord progression introduces harmonic variation. Sparse bell sounds remain prominent in this section, functioning almost as environmental ambience rather than conventional melodic instrumentation.",
+                "image": "PortfolioAssets/Images/dusk/main.png",
+                "audio": "PortfolioAssets/Audio/dusk/Main ver2.mp3"
+            },
+            {
+                "heading": "Ending Music",
+                "text": "The ending soundtrack is composed specifically around the timing and visual progression of the final cutscene.\n\nThe tempo gradually accelerates from 130 BPM to 200 BPM, creating an increasing sense of urgency as the protagonist approaches the moment of accepting his death. A ticking clock is introduced as an additional rhythmic layer, emphasizing the passage of time.\n\nThe piano and pad textures are replaced with string instruments, whose sustained dynamics and fluid, expressive qualities intensify the emotional character of the recurring chord progression.\n\nRather than following a conventional pattern of musical tension and release throughout the composition, the arrangement continuously accumulates instrumental layers, volume, and reverberation toward a single emotional climax.\n\nAt the final moment, the music ends abruptly without a gradual fade-out. This sudden transition from accumulated sonic intensity to silence is intended to create a cathartic release.",
+                "image": "PortfolioAssets/Images/dusk/ending.png",
+                "audio": "PortfolioAssets/Audio/dusk/EndingNew.mp3"
+            },
+            {
                 "heading": "Auditory Storytelling",
-                "text": "Unseen voices evoke absence. Ear ringing connects blink transitions, while repetitive fishing, typing and scratching sounds reinforce the narrative.",
+                "text": "The memory sequences intentionally incorporate distant human voices, despite the absence of visible people in the environment.\n\nThis contrast between auditory presence and visual absence reinforces the feeling of revisiting a past that no longer exists. The voices function as traces of lost experiences, suggesting a world that once surrounded the protagonist.\n\nIn contrast, the childhood fishing sequence excludes background human voices. The mother's physical presence and the quieter environmental soundscape create a more intimate atmosphere, emphasizing the personal connection between the two characters.",
+                "image": "",
+                "audio": ""
+            },
+            {
+                "heading": "My Contributions",
+                "text": "Sound Design · System Design · Narrative Design · 2D Art · Programming",
+                "image": "",
+                "audio": ""
+            },
+            {
+                "heading": "Team",
+                "text": "A collaborative project developed by Joy Yu, Rui Xu, James Li, and Darren Ma.",
                 "image": "",
                 "audio": ""
             }
-        ],
-        "id": "dusk-sound"
+        ]
     }
 ];
