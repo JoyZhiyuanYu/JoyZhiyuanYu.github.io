@@ -2,7 +2,7 @@
 const projects = [
     {
         "category": "games",
-        "title": "Dusk",
+        "title": "The Light at Dusk",
         "style": "dusk",
         "tag": "Narrative · System Design",
         "overview": "A nostalgic, liminal experience in which the player embarks on a cathartic and introspective journey through their life's memories in the moments before passing away.",
@@ -187,7 +187,7 @@ const projects = [
     },
     {
         "category": "sound",
-        "title": "Dusk",
+        "title": "The Light at Dusk",
         "style": "dusk",
         "tag": "Music · Auditory Storytelling",
         "overview": "Original soundtracks and soundscapes connect memory, repetition and emotion.",
