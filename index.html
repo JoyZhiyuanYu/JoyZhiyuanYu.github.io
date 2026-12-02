@@ -1,169 +1,558 @@
 <!DOCTYPE html>
 <html lang="en-us">
-  <head>
+<head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+
     <title>Joy Zhiyuan Yu | Portfolio</title>
+
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css?v=hybrid1">
-  <style>.intro h1{max-width:none;width:100%;font-size:clamp(48px,8vw,150px);line-height:1.05;letter-spacing:-.05em}@media(min-width:1000px){.intro h1{white-space:nowrap}} .projects article:focus-within,.projects article:hover{outline:1px solid #f5a0d8}</style>
+
+    <style>
+        .intro h1 {
+            max-width: none;
+            width: 100%;
+            font-size: clamp(48px, 8vw, 150px);
+            line-height: 1.05;
+            letter-spacing: -.05em;
+        }
+
+        @media (min-width: 1000px) {
+            .intro h1 {
+                white-space: nowrap;
+            }
+        }
+
+        .projects article:focus-within,
+        .projects article:hover {
+            outline: 1px solid #f5a0d8;
+        }
+
+        #game-focus-hint {
+            position: absolute;
+            bottom: 65px;
+            right: 24px;
+            color: white;
+            font-size: 12px;
+            text-shadow: 0 1px 5px black;
+            pointer-events: none;
+            z-index: 10;
+            background: rgba(0, 0, 0, 0.45);
+            padding: 8px 12px;
+            border-radius: 20px;
+        }
+
+        #unity-canvas:focus {
+            outline: none;
+        }
+    </style>
 </head>
-  <body>
+
+<body>
+
+    <!-- INTERACTIVE UNITY PORTFOLIO -->
+
     <div id="unity-container" class="unity-desktop">
-      <canvas id="unity-canvas" width=960 height=600 tabindex="-1"></canvas>
-      <div id="unity-loading-bar">
-        <div id="unity-logo"></div>
-        <div id="unity-progress-bar-empty">
-          <div id="unity-progress-bar-full"></div>
+
+        <canvas
+            id="unity-canvas"
+            width="960"
+            height="600"
+            tabindex="-1">
+        </canvas>
+
+        <div id="unity-loading-bar">
+            <div id="unity-logo"></div>
+
+            <div id="unity-progress-bar-empty">
+                <div id="unity-progress-bar-full"></div>
+            </div>
         </div>
-      </div>
-      <div id="unity-warning"> </div>
-      <div id="unity-footer">
-        <div id="unity-logo-title-footer"></div>
-        <div id="unity-fullscreen-button"></div>
-        <div id="unity-build-title">Portfolio</div>
-      </div>
-      <a class="skip" href="#work">Skip to portfolio ↓</a>
+
+        <div id="unity-warning"></div>
+
+        <div id="unity-footer">
+            <div id="unity-logo-title-footer"></div>
+            <div id="unity-fullscreen-button"></div>
+            <div id="unity-build-title">Portfolio</div>
+        </div>
+
+        <div id="game-focus-hint">
+            Click to interact
+        </div>
+
+        <a class="skip" href="#work">
+            Skip to portfolio ↓
+        </a>
+
     </div>
+
+
+    <!-- NORMAL HTML PORTFOLIO -->
+
     <main id="work">
-      <nav aria-label="Portfolio navigation"><a class="brand" href="#unity-container">JOY ZHIYUAN YU</a><div><a href="#games">Mechanics</a><a href="#art">Art</a><a href="#sound">Sound</a><a href="#about">About</a></div></nav>
-      <header class="intro"><p class="eyebrow">INDEPENDENT GAME DESIGN · CREATIVE WORK</p><h1>Joy Zhiyuan Yu<span>.</span></h1><p>Game designer, 2D artist and sound designer exploring the intersection of interaction, emotion and storytelling.</p><a href="#games">Explore selected work ↓</a></header>
-      <section id="games"><p class="eyebrow">01 / SELECTED WORK</p><h2>Mechanics Design</h2><div class="projects"></div></section>
-      <section id="art"><p class="eyebrow">02 / VISUAL WORK</p><h2>2D Art &amp; Animation</h2><div class="projects"></div></section>
-      <section id="sound"><p class="eyebrow">03 / AUDIO</p><h2>Sound Design</h2><div class="projects"></div></section>
-      <section id="about"><p class="eyebrow">04 / ABOUT</p><h2>About &amp; Contact</h2><p>I'm a game design student at NYU Tisch, working across system design, visual art, animation and sound.</p><a href="mailto:zy3020@nyu.edu">zy3020@nyu.edu</a></section>
-      <footer><span>Joy Zhiyuan Yu</span><a href="#unity-container">Back to interactive portfolio ↑</a></footer>
+
+        <nav aria-label="Portfolio navigation">
+
+            <a class="brand" href="#unity-container">
+                JOY ZHIYUAN YU
+            </a>
+
+            <div>
+                <a href="#games">Mechanics</a>
+                <a href="#art">Art</a>
+                <a href="#sound">Sound</a>
+                <a href="#about">About</a>
+            </div>
+
+        </nav>
+
+
+        <!-- INTRODUCTION -->
+
+        <header class="intro">
+
+            <p class="eyebrow">
+                INDEPENDENT GAME DESIGN · CREATIVE WORK
+            </p>
+
+            <h1>Joy Zhiyuan Yu<span>.</span></h1>
+
+            <p>
+                Game designer, 2D artist and sound designer
+                exploring the intersection of interaction,
+                emotion and storytelling.
+            </p>
+
+            <a href="#games">
+                Explore selected work ↓
+            </a>
+
+        </header>
+
+
+        <!-- MECHANICS DESIGN -->
+
+        <section id="games">
+
+            <p class="eyebrow">
+                01 / SELECTED WORK
+            </p>
+
+            <h2>Mechanics Design</h2>
+
+            <div class="projects"></div>
+
+        </section>
+
+
+        <!-- ART AND ANIMATION -->
+
+        <section id="art">
+
+            <p class="eyebrow">
+                02 / VISUAL WORK
+            </p>
+
+            <h2>2D Art &amp; Animation</h2>
+
+            <div class="projects"></div>
+
+        </section>
+
+
+        <!-- SOUND DESIGN -->
+
+        <section id="sound">
+
+            <p class="eyebrow">
+                03 / AUDIO
+            </p>
+
+            <h2>Sound Design</h2>
+
+            <div class="projects"></div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+
+        <section id="about">
+
+            <p class="eyebrow">
+                04 / ABOUT
+            </p>
+
+            <h2>About &amp; Contact</h2>
+
+            <p>
+                I'm a game design student at NYU Tisch,
+                working across system design, visual art,
+                animation and sound.
+            </p>
+
+            <a href="mailto:zy3020@nyu.edu">
+                zy3020@nyu.edu
+            </a>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <span>Joy Zhiyuan Yu</span>
+
+            <a href="#unity-container">
+                Back to interactive portfolio ↑
+            </a>
+
+        </footer>
+
     </main>
-<script src="projects.js?v=pages1"></script>
-<script>
-for (const p of projects) {
- const grid = document.querySelector('#' + p.category + ' .projects');
- if (!grid) continue;
- const card = document.createElement('article');
- const link = document.createElement('a');
- link.href = 'project.html?id=' + encodeURIComponent(p.id);
- link.style.cssText = 'display:block;height:100%;color:inherit;text-decoration:none';
- if (p.cover) { const img = document.createElement('img'); img.src=p.cover; img.alt=p.title; img.loading='lazy'; img.style.cssText='display:block;width:100%;aspect-ratio:16/9;object-fit:cover'; link.append(img); }
- const body = document.createElement('div'); body.className='details';
- for (const [tag, value, cls] of [['p',p.tag,'eyebrow'],['h3',p.title,''],['p',p.overview,''],['p','View project ↗','']]) { const e=document.createElement(tag); e.textContent=value; e.className=cls; if(value==='View project ↗') e.style.color='#f5a0d8'; body.append(e); }
- link.append(body); card.append(link); grid.append(card);
-}
-</script>
+
+
+    <!-- PROJECT DATA -->
+
+    <script src="projects.js?v=pages2"></script>
+
     <script>
-      var canvas = document.querySelector("#unity-canvas");
-      canvas.addEventListener("wheel", function (event) {
-          if (event.ctrlKey) return;
 
-          event.preventDefault();
+        for (const p of projects) {
 
-          window.scrollBy({
-              top: event.deltaY,
-              behavior: "instant"
-          });
-      }, { passive: false });
-      // Release canvas focus when navigating to the HTML portfolio.
-      document.querySelector('.skip').addEventListener('click', () => canvas.blur());
-      document.querySelector('#work').addEventListener('pointerdown', () => canvas.blur());
+            const grid = document.querySelector(
+                '#' + p.category + ' .projects'
+            );
 
-      // Shows a temporary message banner/ribbon for a few seconds, or
-      // a permanent error message on top of the canvas if type=='error'.
-      // If type=='warning', a yellow highlight color is used.
-      // Modify or remove this function to customize the visually presented
-      // way that non-critical warnings and error messages are presented to the
-      // user.
-      function unityShowBanner(msg, type) {
-        var warningBanner = document.querySelector("#unity-warning");
-        function updateBannerVisibility() {
-          warningBanner.style.display = warningBanner.children.length ? 'block' : 'none';
+            if (!grid) continue;
+
+            const card = document.createElement('article');
+
+            const link = document.createElement('a');
+
+            link.href =
+                'project.html?id=' + encodeURIComponent(p.id);
+
+            link.style.cssText =
+                'display:block;height:100%;color:inherit;text-decoration:none';
+
+            if (p.cover) {
+
+                const img = document.createElement('img');
+
+                img.src = p.cover;
+                img.alt = p.title;
+                img.loading = 'lazy';
+
+                img.style.cssText =
+                    'display:block;width:100%;aspect-ratio:16/9;object-fit:cover';
+
+                link.append(img);
+            }
+
+            const body = document.createElement('div');
+
+            body.className = 'details';
+
+            for (const [tag, value, cls] of [
+                ['p', p.tag, 'eyebrow'],
+                ['h3', p.title, ''],
+                ['p', p.overview, ''],
+                ['p', 'View project ↗', '']
+            ]) {
+
+                const e = document.createElement(tag);
+
+                e.textContent = value;
+                e.className = cls;
+
+                if (value === 'View project ↗') {
+                    e.style.color = '#f5a0d8';
+                }
+
+                body.append(e);
+            }
+
+            link.append(body);
+            card.append(link);
+            grid.append(card);
         }
-        var div = document.createElement('div');
-        div.innerHTML = msg;
-        warningBanner.appendChild(div);
-        if (type == 'error') div.style = 'background: red; padding: 10px;';
-        else {
-          if (type == 'warning') div.style = 'background: yellow; padding: 10px;';
-          setTimeout(function() {
-            warningBanner.removeChild(div);
-            updateBannerVisibility();
-          }, 5000);
-        }
-        updateBannerVisibility();
-      }
-
-      var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/portfolio.loader.js";
-      var config = {
-        arguments: [],
-        dataUrl: buildUrl + "/portfolio.data",
-        frameworkUrl: buildUrl + "/portfolio.framework.js",
-        codeUrl: buildUrl + "/portfolio.wasm",
-        streamingAssetsUrl: "StreamingAssets",
-        companyName: "DefaultCompany",
-        productName: "Portfolio",
-        productVersion: "0.1.0",
-        showBanner: unityShowBanner,
-        // errorHandler: function(err, url, line) {
-        //    alert("error " + err + " occurred at line " + line);
-        //    // Return 'true' if you handled this error and don't want Unity
-        //    // to process it further, 'false' otherwise.
-        //    return true;
-        // },
-      };
-
-      // By default, Unity keeps WebGL canvas render target size matched with
-      // the DOM size of the canvas element (scaled by window.devicePixelRatio)
-      // Set this to false if you want to decouple this synchronization from
-      // happening inside the engine, and you would instead like to size up
-      // the canvas DOM size and WebGL render target sizes yourself.
-      // config.matchWebGLToCanvasSize = false;
-
-      // If you would like all file writes inside Unity Application.persistentDataPath
-      // directory to automatically persist so that the contents are remembered when
-      // the user revisits the site the next time, uncomment the following line:
-      // config.autoSyncPersistentDataPath = true;
-      // This autosyncing is currently not the default behavior to avoid regressing
-      // existing user projects that might rely on the earlier manual
-      // JS_FileSystem_Sync() behavior, but in future Unity version, this will be
-      // expected to change.
-
-      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
-        // Mobile device style: fill the whole browser client area with the game canvas:
-
-        document.querySelector("#unity-container").className = "unity-mobile";
-        canvas.className = "unity-mobile";
-
-        // To lower canvas resolution on mobile devices to gain some
-        // performance, uncomment the following line:
-        // config.devicePixelRatio = 1;
-
-
-      } else {
-        // Desktop style: Render the game canvas in a window that can be maximized to fullscreen:
-        canvas.style.width = "960px";
-        canvas.style.height = "600px";
-      }
-
-      document.querySelector("#unity-loading-bar").style.display = "block";
-
-      var script = document.createElement("script");
-      script.src = loaderUrl;
-      script.onload = () => {
-        createUnityInstance(canvas, config, (progress) => {
-          document.querySelector("#unity-progress-bar-full").style.width = 100 * progress + "%";
-              }).then((unityInstance) => {
-                document.querySelector("#unity-loading-bar").style.display = "none";
-                document.querySelector("#unity-fullscreen-button").onclick = () => {
-                  unityInstance.SetFullscreen(1);
-                };
-
-              }).catch((message) => {
-                unityShowBanner(message, "error");
-              });
-            };
-
-      document.body.appendChild(script);
 
     </script>
-  </body>
+
+
+    <!-- GAME FOCUS AND SCROLL CONTROL -->
+
+    <script>
+
+        var canvas = document.querySelector("#unity-canvas");
+
+        const focusHint =
+            document.getElementById("game-focus-hint");
+
+        let gameFocused = false;
+
+
+        function focusGame() {
+
+            gameFocused = true;
+
+            canvas.focus({
+                preventScroll: true
+            });
+
+            focusHint.textContent =
+                "Game focused · Press Esc to release";
+        }
+
+
+        function unfocusGame() {
+
+            gameFocused = false;
+
+            canvas.blur();
+
+            focusHint.textContent =
+                "Click to interact";
+        }
+
+
+        // Click Unity to focus the game
+
+        canvas.addEventListener("pointerdown", focusGame);
+
+
+        // Control mouse-wheel behavior
+
+        canvas.addEventListener("wheel", function(event) {
+
+            // Allow browser zoom
+
+            if (event.ctrlKey) return;
+
+            event.preventDefault();
+
+            if (!gameFocused) {
+
+                // Prevent Unity from receiving the scroll
+
+                event.stopImmediatePropagation();
+
+                let multiplier = 1;
+
+                if (event.deltaMode === 1) {
+                    multiplier = 16;
+                }
+
+                if (event.deltaMode === 2) {
+                    multiplier = window.innerHeight;
+                }
+
+                // Scroll the normal webpage
+
+                window.scrollBy({
+                    top: event.deltaY * multiplier,
+                    left: event.deltaX * multiplier,
+                    behavior: "instant"
+                });
+            }
+
+            // If focused, allow Unity to receive
+            // the wheel event normally.
+
+        }, {
+            passive: false,
+            capture: true
+        });
+
+
+        // Click outside Unity to release focus
+
+        document.addEventListener("pointerdown", function(event) {
+
+            if (!canvas.contains(event.target)) {
+                unfocusGame();
+            }
+
+        });
+
+
+        // Escape releases game focus
+
+        window.addEventListener("keydown", function(event) {
+
+            if (event.key === "Escape") {
+                unfocusGame();
+            }
+
+        }, true);
+
+
+        // Skip button releases game focus
+
+        document.querySelector(".skip").addEventListener(
+            "click",
+            unfocusGame
+        );
+
+
+        // Release focus when leaving the browser window
+
+        window.addEventListener("blur", unfocusGame);
+
+        canvas.addEventListener("blur", unfocusGame);
+
+
+    </script>
+
+
+    <!-- UNITY LOADER -->
+
+    <script>
+
+        function unityShowBanner(msg, type) {
+
+            var warningBanner =
+                document.querySelector("#unity-warning");
+
+            function updateBannerVisibility() {
+
+                warningBanner.style.display =
+                    warningBanner.children.length
+                    ? 'block'
+                    : 'none';
+            }
+
+            var div = document.createElement('div');
+
+            div.innerHTML = msg;
+
+            warningBanner.appendChild(div);
+
+            if (type == 'error') {
+
+                div.style =
+                    'background: red; padding: 10px;';
+
+            } else {
+
+                if (type == 'warning') {
+
+                    div.style =
+                        'background: yellow; padding: 10px;';
+                }
+
+                setTimeout(function() {
+
+                    warningBanner.removeChild(div);
+
+                    updateBannerVisibility();
+
+                }, 5000);
+            }
+
+            updateBannerVisibility();
+        }
+
+
+        var buildUrl = "Build";
+
+        var loaderUrl =
+            buildUrl + "/portfolio.loader.js";
+
+
+        var config = {
+
+            arguments: [],
+
+            dataUrl:
+                buildUrl + "/portfolio.data",
+
+            frameworkUrl:
+                buildUrl + "/portfolio.framework.js",
+
+            codeUrl:
+                buildUrl + "/portfolio.wasm",
+
+            streamingAssetsUrl:
+                "StreamingAssets",
+
+            companyName:
+                "DefaultCompany",
+
+            productName:
+                "Portfolio",
+
+            productVersion:
+                "0.1.0",
+
+            showBanner:
+                unityShowBanner
+        };
+
+
+        // Mobile and desktop settings
+
+        if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+
+            document.querySelector("#unity-container").className =
+                "unity-mobile";
+
+            canvas.className = "unity-mobile";
+
+        } else {
+
+            canvas.style.width = "960px";
+
+            canvas.style.height = "600px";
+        }
+
+
+        document.querySelector("#unity-loading-bar").style.display =
+            "block";
+
+
+        var script = document.createElement("script");
+
+        script.src = loaderUrl;
+
+
+        script.onload = () => {
+
+            createUnityInstance(canvas, config, (progress) => {
+
+                document.querySelector(
+                    "#unity-progress-bar-full"
+                ).style.width = 100 * progress + "%";
+
+            }).then((unityInstance) => {
+
+                document.querySelector(
+                    "#unity-loading-bar"
+                ).style.display = "none";
+
+                document.querySelector(
+                    "#unity-fullscreen-button"
+                ).onclick = () => {
+
+                    unityInstance.SetFullscreen(1);
+                };
+
+            }).catch((message) => {
+
+                unityShowBanner(message, "error");
+
+            });
+        };
+
+
+        document.body.appendChild(script);
+
+    </script>
+
+</body>
 </html>
