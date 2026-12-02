@@ -149,41 +149,79 @@ const projects = [
         ]
     },
     {
+        "id": "rave-art",
         "category": "art",
-        "title": "RAVEPoser",
+        "title": "Rave Poser",
         "style": "rave",
         "tag": "2D Art · Animation",
-        "overview": "A rave-inspired game combining hand-drawn animation and rhythmic interaction.",
+
+        "overview": "Rave Poser is a single-player rhythm game in which players experience a local rave through the perspective of a young girl. Players match the beat, immerse themselves in the music, and enjoy the atmosphere of the rave.",
+
         "cover": "PortfolioAssets/Images/raveposer.png",
         "video": "StreamingAssets/Videos/RAVEPoser.mp4",
         "itchURL": "",
+
         "sections": [
             {
                 "heading": "Art Direction",
-                "text": "Playful black-and-white cartoons contrast with more realistic drinking animations and a colorful disco sequence.",
-                "image": "",
-                "audio": ""
+                "text": "I adopted a minimalist black-and-white cartoon style to capture the playful energy of rave culture rather than presenting a realistic depiction of nightlife. The visual direction emphasizes enjoyment and self-expression.\n\nWhen the protagonist chooses to drink, the art style shifts toward more realistic human proportions. This visual contrast introduces a more serious tone, emphasizing the potential negative consequences of alcohol consumption, which mechanically increases the game's difficulty and can eventually end the game.\n\nTo balance environmental liveliness with gameplay readability, a visual hierarchy is established through color, contrast, and movement. The background dancers are rendered as muted silhouettes, while the protagonist and DJ retain distinct white outlines. Highly saturated colors are reserved for rhythm indicators and performance feedback, directing the player's attention toward time-sensitive interactions without sacrificing the energetic atmosphere of the rave.",
+                "layout": "stack"
             },
             {
-                "heading": "Animation",
-                "text": "Two-frame animations at one frame per second create a deliberately sketchy visual rhythm.",
-                "image": "",
-                "audio": ""
+                "heading": "Animation Style",
+                "text": "I adopted a two-frame looping animation style to establish a consistent, playful visual identity. By carefully controlling the timing of each frame, I aimed to minimize distracting visual jitter while preserving the charm of limited animation.\n\nRather than pursuing realistic, fluid movement, this limited animation establishes a distinctive hand-drawn aesthetic. Subtle line boil creates a sense of continuous movement, bringing otherwise static illustrations to life. This technique extends beyond character animation to environmental elements, creating an animated world that feels energetic even when the player is not actively interacting with it. This approach also reduced production time, allowing me to animate a greater variety of environmental elements.",
+                "layout": "stack"
             },
             {
-                "heading": "Interactive Animation",
-                "text": "Holding and releasing the mouse controls drinking, with transitional animation states. Six background dances are randomized and repeat in four-loop patterns.",
-                "image": "",
-                "audio": ""
+                "heading": "Interactive Character Animation",
+                "text": "The drinking sequence is designed around the player's continuous input. Players hold the mouse button to drink and can release it at any moment to stop. To accommodate this interaction, I divided the animation into four distinct states: holding, pre-drinking, drinking, and death.",
+                "image": "PortfolioAssets/Images/raveposer/drinking spritesheet1.png",
+                "layout": "stack"
             },
             {
-                "heading": "Contributions",
-                "text": "Solo project: 2D art, system design, sound design and programming.",
-                "image": "",
-                "audio": ""
+                "heading": "",
+                "text": "The pre-drinking animation serves as a transitional movement, creating anticipation when entering the drinking state. When played in reverse, it allows the character to return naturally to the holding position.",
+                "images": [
+                    "PortfolioAssets/Images/raveposer/dead spritesheet.png",
+                    "PortfolioAssets/Images/raveposer/drinking animator.png"
+                ],
+                "layout": "gallery"
+            },
+            {
+                "heading": "",
+                "text": "Through an animation state machine, these individual sequences are connected to create responsive transitions while maintaining visual continuity. Rather than treating animation as a purely visual element, it is integrated directly into the gameplay system, allowing character movement to communicate player actions and their consequences.",
+                "layout": "subsection"
+            },
+            {
+                "heading": "Procedural Dance Animation",
+                "text": "To maintain visual variety during the rhythm gameplay, I created six distinct dance animations that are selected randomly. Without relying on dialogue or detailed facial expressions, the protagonist communicates her enjoyment of music through body language. Distinct arm gestures, body orientations, and expressive poses create variation in her dancing.",
+                "images": [
+                    "PortfolioAssets/Images/raveposer/dance animator.png",
+                    "PortfolioAssets/Images/raveposer/dance code.png"
+                ],
+                "layout": "gallery"
+            },
+            {
+                "heading": "",
+                "text": "Each dance cycle repeats four times before transitioning to another, creating recognizable movement patterns inspired by the four-beat structure commonly found in dance music. This combination of handcrafted animation loops and randomized sequencing reduces visual repetition while maintaining the energetic atmosphere of the rave.",
+                "image": "PortfolioAssets/Images/raveposer/dance spritesheet.png",
+                "layout": "stack"
+            },
+            {
+                "heading": "",
+                "images": [
+                    "PortfolioAssets/Images/raveposer/dance1.png",
+                    "PortfolioAssets/Images/raveposer/dance2.png",
+                    "PortfolioAssets/Images/raveposer/dance3.png"
+                ],
+                "layout": "gallery-three"
+            },
+            {
+                "heading": "Solo Project",
+                "text": "2D Art · 2D Animation · System Design · Sound Design · Programming",
+                "layout": "stack"
             }
-        ],
-        "id": "raveposer"
+        ]
     },
     {
         "category": "art",
