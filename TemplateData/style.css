@@ -65,3 +65,22 @@ footer { border-top: 1px solid #49404f; font-size: 14px; }
         white-space: nowrap;
     }
 }
+
+#unity-container .skip {
+    bottom: 24px;
+    right: 24px;
+}
+
+#game-focus-hint {
+    position: absolute;
+    bottom: 88px;
+    right: 24px;
+    font-size: 13px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.85);
+    background: rgba(0, 0, 0, 0.45);
+    padding: 8px 14px;
+    border-radius: 20px;
+    pointer-events: none;
+    z-index: 20;
+}
