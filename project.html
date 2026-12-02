@@ -36,9 +36,231 @@ h2 {
         font-size: 24px;
     }
 }
+/* Subsections without unnecessary dividing lines */
+
+.case-subsection {
+    border-top: none;
+    padding: 16px 0;
+}
+
+.case-subsection h2 {
+    font-size: 25px;
+}
+
+/* Side-by-side image gallery */
+
+.case-gallery {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 20px;
+    align-items: center;
+    margin: 28px 0;
+}
+
+.case-gallery img {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    object-fit: contain;
+}
+
+/* Unequal image sizes for daily and final summaries */
+
+.case-gallery.summary {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr);
+}
+
+/* Mobile layout */
+
+@media (max-width: 720px) {
+    .case-gallery,
+    .case-gallery.summary {
+        grid-template-columns: 1fr;
+    }
+}
 </style></head><body><nav><a id="back" href="index.html#work">← Back to portfolio</a><a href="index.html#work">JOY ZHIYUAN YU</a></nav><main id="project"></main><script src="projects.js?v=case3"></script><script>
-const p=projects.find(x=>x.id===new URLSearchParams(location.search).get('id'));const root=document.getElementById('project');
-function add(parent,tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;parent.append(e);return e;}
-function media(parent,tag,path){if(!path)return;const e=add(parent,tag);e.src=path;if(tag==='img'){e.alt=p.title;e.loading='lazy'}else{e.controls=true;e.preload='none'}return e;}
-if(!p){add(root,'h1','Project not found');}else{document.title=p.title+' | Joy Zhiyuan Yu';document.getElementById('back').href='index.html#'+p.category;add(root,'p',({games:'Mechanics Design',art:'2D Art & Animation',sound:'Sound Design'})[p.category]+' / '+p.tag,'tag');add(root,'h1',p.title);if(p.id!=='dusk-mechanics')add(root,'p',p.overview);if(p.video){const v=media(root,'video',p.video);if(p.cover)v.poster=p.cover;v.playsInline=true;}else media(root,'img',p.cover);if(p.itchURL){const a=add(root,'a','Play on itch.io ↗');a.href=p.itchURL;}if(p.id==='dusk-mechanics'){const overview=add(root,'section');add(overview,'h2','Game Overview');add(overview,'p',p.overview);}for(const s of p.sections||[]){const section=add(root,'section');if(s.layout==='heading'){section.className='case-heading';add(section,'h2',s.heading);continue;}const split=s.image&&(s.layout==='left'||s.layout==='right');section.className=split?'case-split '+s.layout:'case-stack';const copy=add(section,'div',null,'case-copy');add(copy,'h2',s.heading);if(s.text)add(copy,'p',s.text);media(section,'img',s.image);media(copy,'audio',s.audio);}if(!p.sections?.length)add(root,'p','More project details coming soon.','placeholder');const footer=add(root,'footer');const a=add(footer,'a','← Back to portfolio');a.href='index.html#'+p.category;}
+const p = projects.find(
+    x => x.id === new URLSearchParams(location.search).get('id')
+);
+
+const root = document.getElementById('project');
+
+function add(parent, tag, text, cls) {
+    const e = document.createElement(tag);
+
+    if (text) e.textContent = text;
+    if (cls) e.className = cls;
+
+    parent.append(e);
+    return e;
+}
+
+function media(parent, tag, path) {
+    if (!path) return;
+
+    const e = add(parent, tag);
+    e.src = path;
+
+    if (tag === 'img') {
+        e.alt = p.title;
+        e.loading = 'lazy';
+    } else {
+        e.controls = true;
+        e.preload = 'none';
+    }
+
+    return e;
+}
+
+if (!p) {
+
+    add(root, 'h1', 'Project not found');
+
+} else {
+
+    document.title = p.title + ' | Joy Zhiyuan Yu';
+
+    document.getElementById('back').href =
+        'index.html#' + p.category;
+
+    const categoryNames = {
+        games: 'Mechanics Design',
+        art: '2D Art & Animation',
+        sound: 'Sound Design'
+    };
+
+    add(
+        root,
+        'p',
+        categoryNames[p.category] + ' / ' + p.tag,
+        'tag'
+    );
+
+    add(root, 'h1', p.title);
+
+    // Mechanics projects display their overview
+    // underneath the gameplay video.
+
+    const overviewBelowVideo =
+        p.category === 'games';
+
+    if (!overviewBelowVideo) {
+        add(root, 'p', p.overview);
+    }
+
+    // Gameplay video or cover image
+
+    if (p.video) {
+        const v = media(root, 'video', p.video);
+
+        if (p.cover) v.poster = p.cover;
+
+        v.playsInline = true;
+    } else {
+        media(root, 'img', p.cover);
+    }
+
+    // Itch.io link
+
+    if (p.itchURL) {
+        const a = add(root, 'a', 'Play on itch.io ↗');
+        a.href = p.itchURL;
+    }
+
+    // Game overview
+
+    if (overviewBelowVideo) {
+        const overview = add(root, 'section');
+
+        add(overview, 'h2', 'Game Overview');
+        add(overview, 'p', p.overview);
+    }
+
+    // Project sections
+
+    for (const s of p.sections || []) {
+
+        const section = add(root, 'section');
+
+        // Large section heading
+
+        if (s.layout === 'heading') {
+            section.className = 'case-heading';
+            add(section, 'h2', s.heading);
+            continue;
+        }
+
+        // Determine layout
+
+        const split =
+            s.image &&
+            (s.layout === 'left' || s.layout === 'right');
+
+        if (split) {
+            section.className = 'case-split ' + s.layout;
+        } else if (s.layout === 'subsection') {
+            section.className = 'case-subsection';
+        } else {
+            section.className = 'case-stack';
+        }
+
+        // Text content
+
+        const copy = add(section, 'div', null, 'case-copy');
+
+        if (s.heading) {
+            add(copy, 'h2', s.heading);
+        }
+
+        if (s.text) {
+            add(copy, 'p', s.text);
+        }
+
+        // Single image
+
+        media(section, 'img', s.image);
+
+        // Multiple images
+
+        if (s.images && s.images.length > 0) {
+
+            const gallery = add(
+                section,
+                'div',
+                null,
+                'case-gallery'
+            );
+
+            if (s.layout === 'gallery-summary') {
+                gallery.classList.add('summary');
+            }
+
+            for (const imagePath of s.images) {
+                media(gallery, 'img', imagePath);
+            }
+        }
+
+        // Audio player
+
+        media(copy, 'audio', s.audio);
+    }
+
+    // Placeholder for unfinished projects
+
+    if (!p.sections?.length) {
+        add(
+            root,
+            'p',
+            'More project details coming soon.',
+            'placeholder'
+        );
+    }
+
+    // Back button
+
+    const footer = add(root, 'footer');
+    const a = add(footer, 'a', '← Back to portfolio');
+
+    a.href = 'index.html#' + p.category;
+}
 </script></body></html>

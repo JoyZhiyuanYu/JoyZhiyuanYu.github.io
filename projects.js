@@ -50,35 +50,103 @@ const projects = [
         "id": "dusk-mechanics"
     },
     {
+        "id": "love-mechanics",
         "category": "games",
         "title": "Love, Actually?",
         "style": "love",
         "tag": "Interaction · Psychology",
-        "overview": "A physically interactive dating game exploring the psychological factors behind interpersonal attraction.",
+        "overview": "A physically interactive dating game and exploratory psychology experiment that investigates the factors influencing interpersonal attraction. Through narrative choices, physical cards, and a character-specific affection system, the game explores how players approach romantic relationships and develop preferences.",
+
         "cover": "PortfolioAssets/Images/love.png",
         "video": "StreamingAssets/Videos/love.mp4",
         "itchURL": "",
+
         "sections": [
             {
+                "heading": "System Design",
+                "text": "The game incorporates six psychological factors of attraction:\n\n• Physical Attraction\n• Propinquity\n• Similarity\n• Scarcity\n• Social Comparison\n• Affective Influences",
+                "image": "PortfolioAssets/Images/love/physicalbox.png",
+                "layout": "right"
+            },
+            {
+                "heading": "",
+                "text": "Each factor is represented by a physical RFID card that players use to interact with and pursue different characters. Psychological concepts are translated into actionable gameplay mechanics, allowing players to explore different approaches to interpersonal attraction.",
+                "image": "PortfolioAssets/Images/love/cards.png",
+                "layout": "stack"
+            },
+            {
                 "heading": "Design Goals",
-                "text": "The game uses physical cards and RFID interaction to encourage players to deliberate over their choices.",
-                "image": "",
-                "audio": ""
+                "layout": "heading"
             },
             {
-                "heading": "Affection System",
-                "text": "Six factors shape attraction: physical attraction, propinquity, similarity, scarcity, social comparison and affective influences. Characters respond differently to these factors.",
-                "image": "",
-                "audio": ""
+                "heading": "Encouraging Deliberation",
+                "text": "The physical card interface introduces intentional friction into the decision-making process. Unlike conventional digital dialogue selections, players must physically examine and select a card before committing to a decision. This interaction encourages more thoughtful choices while aiming to reduce habitual and impulsive selections.",
+                "layout": "subsection"
             },
             {
-                "heading": "Reflection",
-                "text": "The final summary compares the player’s most frequently selected factors with character affection and the preferred factors of their favorite character.",
-                "image": "",
-                "audio": ""
+                "heading": "Supporting Playful Exploration",
+                "text": "Engaging visuals, character-specific dialogue, and unpredictable interactions encourage curiosity and experimentation. The playful nature of the experience allows players to explore psychological concepts through interaction rather than direct instruction.",
+                "layout": "subsection"
+            },
+            {
+                "heading": "Facilitating a Safe Space",
+                "text": "The game creates an intimate and private environment in which players can explore romantic preferences and relationship dynamics without the social pressure associated with real-life interactions.",
+                "layout": "subsection"
+            },
+            {
+                "heading": "Character-Specific Affection System",
+                "text": "Each character has a unique distribution of attraction preferences, represented through a weighted affection system. The same card generates different levels of affection depending on the character it is used on.",
+                "image": "PortfolioAssets/Images/love/charactersystem.png",
+                "layout": "stack"
+            },
+            {
+                "heading": "",
+                "text": "To prevent players from relying on a single strategy, each in-game day favors a particular factor of attraction, temporarily increasing its effectiveness and encouraging players to diversify their choices.\n\nThis creates a dynamic relationship between individual preferences, situational influences, and player decisions, reflecting the complexity of interpersonal attraction.",
+                "images": [
+                    "PortfolioAssets/Images/love/day3.png",
+                    "PortfolioAssets/Images/love/day4.png"
+                ],
+                "layout": "gallery"
+            },
+            {
+                "heading": "Psychological Experiment",
+                "layout": "heading"
+            },
+            {
+                "heading": "Research Question",
+                "text": "How do individuals prioritize different factors of attraction when pursuing romantic relationships, and how do their behavioral choices relate to their character preferences?",
+                "layout": "subsection"
+            },
+            {
+                "heading": "Experimental Design",
+                "text": "The dating game serves as an interactive environment for observing player behavior. Instead of directly asking participants which factors they consider most important in romantic relationships, the system collects behavioral data through their card selections throughout the experience.\n\nThe character-specific affection weights and daily modifiers introduce different conditions under which players make romantic decisions.",
+                "layout": "subsection"
+            },
+            {
+                "heading": "Behavioral Data Collection",
+                "text": "Throughout the experience, the system records:\n\n• The frequency of each factor of attraction selected by the player.\n• The accumulated affection level with each character.\n• The player's favorite character and that character's attraction preferences.",
+                "layout": "subsection"
+            },
+            {
+                "heading": "Comparative Analysis",
+                "text": "At the end of the game, the system presents the player's three most frequently selected factors alongside their favorite character's preferred factors of attraction.\n\nThis comparison is designed to explore whether players tend to favor characters who share similar attraction preferences, as well as whether their behavioral choices align with their perceived romantic preferences.\n\nRather than treating the final outcome as a conventional winning or losing condition, the system presents it as an opportunity for psychological interpretation and self-discovery.",
+                "images": [
+                    "PortfolioAssets/Images/love/dailysummary.png",
+                    "PortfolioAssets/Images/love/finalsummary.png"
+                ],
+                "layout": "gallery-summary"
+            },
+            {
+                "heading": "My Contributions",
+                "text": "System Design · 2D Art · Sound Design · Programming",
+                "layout": "stack"
+            },
+            {
+                "heading": "Team",
+                "text": "A collaborative project developed by Joy Yu, Nataly Li, and Saun Chen.",
+                "layout": "subsection"
             }
-        ],
-        "id": "love-actually"
+        ]
     },
     {
         "category": "art",
