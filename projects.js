@@ -223,36 +223,53 @@ const projects = [
             }
         ]
     },
-    {
+        {
+        "id": "forest-art",
         "category": "art",
-        "title": "Forest project",
+        "title": "Human Forest",
         "style": "forest",
-        "tag": "2D Art · Creature Design",
-        "overview": "A quiet forest-growing experience exploring pain and growth through organic forms.",
+        "tag": "2D Art · Creature Design · Animation",
+
+        "overview": "An idle game in which a surreal forest gradually grows from blood, ash, and tears. Players can interact with the environment by dragging objects and adjusting their viewpoint, immersing themselves in a slow-paced, contemplative experience.",
+
         "cover": "PortfolioAssets/Images/forest.png",
         "video": "StreamingAssets/Videos/forest.mp4",
         "itchURL": "",
+
         "sections": [
             {
                 "heading": "Art Direction",
-                "text": "Blood, ash and tears become the materials from which a forest grows. Sketchy lines and muted red, gray and blue creatures evoke an intimate, dreamlike atmosphere.",
-                "image": "",
-                "audio": ""
+                "text": "The entire game serves as a visual metaphor for pain and growth. A girl rendered in unstable, hand-drawn lines repeatedly opens and closes her eyes, suggesting a state between dreaming and consciousness.\n\nThe creatures inhabiting the forest are manifestations of her imagination and physical pain, originating from blood, ash, and tears. By combining familiar botanical silhouettes with visceral bodily elements, I aimed to create creatures that feel simultaneously natural and unsettling. Their ambiguity reflects the coexistence of suffering and growth.\n\nI adopted a loose, sketch-like aesthetic to capture this ambiguous state of mind. Red, gray, and blue establish a consistent visual language for the creatures, while their organic forms draw inspiration from seeds, grass, trees, flowers, and rocks.",
+                "layout": "stack"
             },
             {
                 "heading": "Creature Design",
-                "text": "Natural forms and bodily motifs develop into increasingly complex creatures.",
-                "image": "",
-                "audio": ""
+                "text": "The creatures follow a hierarchical evolution system, gradually transforming from simple materials into increasingly complex organic forms.\n\nEach evolved creature inherits visual characteristics from its original materials, preserving recognizable elements through color, texture, and shape. These characteristics are combined with natural forms to create surreal organisms that exist somewhere between the familiar and the unsettling.",
+                "image": "PortfolioAssets/Images/forest/evolve.png",
+                "layout": "stack"
+            },
+            {
+                "heading": "",
+                "text": "As the creatures evolve, their original associations with pain gradually become less recognizable, transforming into increasingly elaborate forms of life. This visual transformation serves as a metaphor for how people internalize pain and gradually transform it into something more bearable.",
+                "layout": "subsection"
             },
             {
                 "heading": "Animation",
-                "text": "Subtle two-frame creature loops and a five-frame blinking animation bring the scene to life.",
-                "image": "",
-                "audio": ""
+                "text": "I adopted a two-frame looping animation technique throughout the environment. Subtle variations between hand-drawn frames create an organic sense of movement, giving the impression that the forest is continuously breathing and growing.\n\nThe girl in the background follows a five-frame animation sequence, repeatedly opening and closing her eyes. The spawning of new objects is synchronized with the fourth frame of her animation, establishing a visual connection between her physical presence and the imaginary forest.",
+                "image": "PortfolioAssets/Images/forest/wakeup%20spritesheet.png",
+                "layout": "stack"
+            },
+            {
+                "heading": "",
+                "text": "Rather than emphasizing dramatic gestures or exaggerated movement, I intentionally kept the animations restrained. The subtle motion and repetitive pacing contribute to an intimate, melancholic atmosphere, allowing players to observe the gradual transformation of the environment.",
+                "layout": "subsection"
+            },
+            {
+                "heading": "Solo Project",
+                "text": "2D Art · 2D Animation · System Design · Sound Design · Programming",
+                "layout": "stack"
             }
-        ],
-        "id": "forest"
+        ]
     },
     {
         "category": "sound",
