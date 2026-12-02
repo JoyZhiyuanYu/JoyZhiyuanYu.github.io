@@ -271,42 +271,61 @@ const projects = [
             }
         ]
     },
-    {
+        {
+        "id": "delivercoo-sound",
         "category": "sound",
         "title": "Delivercoo",
         "style": "delivery",
         "tag": "Music · Environmental Audio",
-        "overview": "Original electronic music and urban soundscapes for a fast-paced pigeon pizza delivery game set in New York City.",
+        "overview": "A single-player speedrunning game in which players take on the role of a pigeon delivering pizzas across New York City before an approaching storm intensifies. Players must navigate different routes, complete tasks, and maintain the quality of their pizzas under time pressure.",
         "cover": "PortfolioAssets/Images/delivercoo.png",
         "video": "StreamingAssets/Videos/delivercoo.mp4",
         "itchURL": "",
         "sections": [
             {
-                "heading": "Title Music",
-                "text": "A 120 BPM track combines electronic and acoustic textures, drum kit changes and DJ scratches.",
+                "heading": "Sound Direction",
+                "text": "The game embraces a humorous, chaotic, and fast-paced atmosphere. Players must balance multiple responsibilities while navigating the unpredictable urban environment.\n\nTo complement this experience, I designed an energetic and playful soundtrack that reinforces the urgency of pizza delivery while maintaining the game's lighthearted personality. The overall sound direction combines electronic music, unconventional sound samples, and layered environmental audio.",
                 "image": "",
                 "audio": ""
+            },
+            {
+                "heading": "Title Music",
+                "text": "The title music is composed at 120 BPM, establishing an energetic atmosphere before the gameplay begins.\n\nThe composition consists of seven tracks, combining instrumental sounds with electronic synthesizers to create a playful and layered sonic identity.\n\nWhile the underlying drum pattern remains consistent, the drum kit alternates after eight bars. This introduces timbral variation without disrupting the rhythmic continuity, reducing the monotony of repetition.\n\nDJ scratching is used as a transitional element between different sections, creating a playful connection between contrasting instrumental textures.",
+                "image": "PortfolioAssets/Images/delivercoo/title music.png",
+                "audio": "PortfolioAssets/Audio/delivercoo/title.mp3"
             },
             {
                 "heading": "Main Scene Music",
-                "text": "A 140 BPM Jersey club-inspired track incorporates car horns, a restaurant bell and a processed voice sample.",
+                "text": "The main gameplay soundtrack increases the tempo to 140 BPM to reinforce the urgency and chaotic energy.\n\nCompared to the title music, the composition features nine tracks with more melodic and harmonic layers. I incorporated a Jersey Club-inspired drum pattern, drawing on the regional club music culture associated with the New York metropolitan area.\n\nShort chord patterns create a more rhythmic and energetic texture. To maintain sonic consistency between the title and gameplay music, I reused the Brainfreeze drum kit and the eight-bar drum kit alternation structure.\n\nEnvironmental sounds, including car horns and restaurant bells, are incorporated as musical transition elements. A pitch-processed vocal sample saying “I want pizza” further reinforces the humorous identity of the game.\n\nBy integrating recognizable everyday sounds into the composition, I aimed to blur the boundary between the soundtrack and the urban environment.",
+                "image": "PortfolioAssets/Images/delivercoo/main scene music.png",
+                "audio": "PortfolioAssets/Audio/delivercoo/MainSong.mp3"
+            },
+            {
+                "heading": "Environmental Sound",
+                "text": "To create a lively urban soundscape, I implemented spatial audio for environmental elements such as moving cars, pedestrians, skaters, and subway stations.\n\nThese sounds are positioned within the 3D environment, allowing their presence and intensity to change according to the player's location.\n\nA continuous layer of city ambience plays alongside the soundtrack, maintaining a consistent sense of place while localized sound sources introduce environmental variation.",
                 "image": "",
                 "audio": ""
             },
             {
-                "heading": "Environmental Sound",
-                "text": "Street crowds, cars, skaters and subway ambience establish the city. Movement sounds respond to player actions.",
+                "heading": "Interactive Movement Audio",
+                "text": "Different modes of transportation are accompanied by distinct movement sounds. Walking, cycling, and skateboarding each have their own sonic identity, reinforcing the physical characteristics of the player's movement.\n\nMovement sounds respond dynamically to player input, strengthening the connection between player actions and auditory feedback.\n\nTogether, these interactive audio layers contribute to a responsive and immersive urban environment.",
+                "image": "",
+                "audio": ""
+            },
+            {
+                "heading": "My Contributions",
+                "text": "Sound Design · 2D Art · 2D Animation · System Design",
                 "image": "",
                 "audio": ""
             },
             {
                 "heading": "Team",
-                "text": "Joy Yu, Rui Xu, Paige Nanjo, Serena Li, Casey Varnelis.",
+                "text": "A collaborative project developed by Joy Yu, Rui Xu, Paige Nanjo, Serena Li, and Casey Varnelis.",
+                "layout": "subsection",
                 "image": "",
                 "audio": ""
             }
-        ],
-        "id": "delivercoo-sound"
+        ]
     },
     {
         "category": "sound",

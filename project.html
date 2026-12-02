@@ -110,6 +110,24 @@ img[src*="forest/wakeup"] {
     height: auto;
     margin: 28px auto;
 }
+/* Sound design audio players */
+
+.case-copy audio {
+    display: block;
+    width: 100%;
+    height: 54px;
+    margin: 24px 0 12px;
+    border-radius: 30px;
+}
+
+/* Music production screenshots */
+
+img[src*="delivercoo/"] {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    margin: 24px auto;
+}
 </style></head><body><nav><a id="back" href="index.html#work">← Back to portfolio</a><a href="index.html#work">JOY ZHIYUAN YU</a></nav><main id="project"></main><script src="projects.js?v=case3"></script><script>
 const p = projects.find(
     x => x.id === new URLSearchParams(location.search).get('id')
@@ -296,4 +314,19 @@ if (!p) {
 
     a.href = 'index.html#' + p.category;
 }
+// Only allow one media player to play at a time.
+
+document.addEventListener('play', function (event) {
+
+    if (!(event.target instanceof HTMLMediaElement)) return;
+
+    document.querySelectorAll('audio, video').forEach(media => {
+
+        if (media !== event.target) {
+            media.pause();
+        }
+
+    });
+
+}, true);
 </script></body></html>
