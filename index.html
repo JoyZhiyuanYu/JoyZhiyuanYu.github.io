@@ -81,6 +81,26 @@
         #unity-canvas:focus {
             outline: none;
         }
+        .mobile-launch {
+    display: block;
+    margin-top: 24px;
+    padding: 14px 24px;
+
+    background: #24212e;
+    color: #f5a0d8;
+
+    border: 1px solid #f5a0d8;
+    border-radius: 30px;
+
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.mobile-launch:hover {
+    background: #f5a0d8;
+    color: #18171e;
+}
     </style>
 </head>
 
@@ -632,7 +652,44 @@
         };
 
 
+        const isMobile =
+    /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ||
+    (navigator.platform === "MacIntel" &&
+     navigator.maxTouchPoints > 1);
+
+if (isMobile) {
+
+    const container = document.getElementById("unity-container");
+
+    container.style.display = "none";
+
+    const button = document.createElement("button");
+
+    button.textContent = "Launch interactive portfolio";
+    button.className = "mobile-launch";
+
+    document.querySelector(".intro").appendChild(button);
+
+    button.addEventListener("click", function () {
+
+        container.style.display = "";
+
+        button.remove();
+
         document.body.appendChild(script);
+
+        container.scrollIntoView({
+            behavior: "smooth"
+        });
+
+    });
+
+} else {
+
+    // Desktop: load Unity normally
+    document.body.appendChild(script);
+
+}
 
     </script>
 
